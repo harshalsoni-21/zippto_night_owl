@@ -1,0 +1,6 @@
+orders.csv
+*.zip
+__pycache__/
+.venv/
+.env
+.streamlit/secrets.toml
