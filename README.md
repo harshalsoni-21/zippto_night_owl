@@ -226,11 +226,11 @@ Lift was 36.57% in the first week and averaged 6.65% over the last three observe
 ## AI judgment
 
 AI built the analysis code and this report. The numerical results are calculated by the project code from the supplied files.
+## How I checked it:
 
-### How I checked it
+ "I matched the dashboard's night margin and order count with the script output."
 
-TO BE WRITTEN BY ME
+## Where AI was wrong:
 
-### Where AI was wrong
-
+ "Codex's first dashboard had date and night-hour filters, but the task needed hour band, week and experiment group filters. I asked it to fix this."
 TO BE WRITTEN BY ME
